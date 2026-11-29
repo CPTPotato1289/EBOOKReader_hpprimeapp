@@ -107,7 +107,7 @@ def build_list(book_name):
     files = eval('AFiles()')
     vol_files = []  
     for f in files:
-        if f.lower().startswith(book_name) and f.lower().endswith('_book.txt'):
+        if f.lower().startswith(book_name.lower()) and f.lower().endswith('_book.txt'):
             base = f[:-9]
             if base == book_name:
                 vol_files.append((0, f))
